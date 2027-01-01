@@ -4,30 +4,30 @@
 class Zooming < Formula
   desc "Continuous verification CLI for humans and coding agents"
   homepage "https://zooming.computer"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.0/zooming-darwin-arm64.tar.gz"
-      sha256 "a945ff9d9b20f3639da632514a0b5a21a992e483a9836f71e84e5212b7672d43"
+      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.1/zooming-darwin-arm64.tar.gz"
+      sha256 "d9647fea369d0cca2d17e793ffe901f59405346c28b2b6cfcf61b510bb6c2c9f"
     end
 
     on_intel do
-      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.0/zooming-darwin-x64.tar.gz"
-      sha256 "8f997eb2e0297f232dcf5f6816c8cf725f85fc0cccee484e7eb7b325928ad85f"
+      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.1/zooming-darwin-x64.tar.gz"
+      sha256 "b53a8b8938637baee3039b8ad5a1e01cb606b5413c43db373812ca91ee681492"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.0/zooming-linux-arm64.tar.gz"
-      sha256 "ee9ab9a80c64e18751e71e0a181af600e1c2c6957e7366f9279f734e2f11d588"
+      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.1/zooming-linux-arm64.tar.gz"
+      sha256 "3e99045f9bd52d4400731277b7c40e4930f36c1b20fc11ba01f42b5db5900dca"
     end
 
     on_intel do
-      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.0/zooming-linux-x64.tar.gz"
-      sha256 "7f64d0a5be9f43d4b265a2ad5e305b783267353c5b1aa4b3fc7c8a2be220a2d5"
+      url "https://github.com/zoomingcomputer/zooming/releases/download/v0.1.1/zooming-linux-x64.tar.gz"
+      sha256 "f46895c96df0cef0d1a9a7bc85f2f42add76066568efac4393a6ee67a88aee34"
     end
   end
 
